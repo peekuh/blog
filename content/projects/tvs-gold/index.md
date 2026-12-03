@@ -1,6 +1,7 @@
 +++
 title = "TVS Gold XL"
 layout = "gallery"
+url = "/tvs-gold/"
 cover = "finished-keyboard.jpg"
 hero = { src = "finished-keyboard.jpg", alt = "Rebuilt TVS Gold XL keyboard in a black case, with blue keycaps and yellow Escape and arrow keys, on a dark surface." }
 
