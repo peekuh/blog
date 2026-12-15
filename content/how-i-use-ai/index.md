@@ -1,6 +1,7 @@
 +++
 title = "how i work with agents"
 date = 2026-12-15
+aliases = ["/agents/"]
 _build = { list = "never" }
 +++
 
