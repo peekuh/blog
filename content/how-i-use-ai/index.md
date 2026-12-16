@@ -5,7 +5,7 @@ aliases = ["/agents/"]
 _build = { list = "never" }
 +++
 
-I split my work across 2 vm’s, one laptop and a smartphone. (the agent that made the blunder runs on one of these :)
+I split my work across 2 vm’s, one laptop and a smartphone.
 
 I use [Tern](https://stencil.so/tern) which is a terminal that makes switching between machines convenient. It also has a native mobile app which lets me work on the go.
 
