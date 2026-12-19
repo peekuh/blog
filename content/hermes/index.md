@@ -5,6 +5,7 @@ type = "posts"
 author = "Srijan"
 authorTwitter = "lpeekl"
 readingTime = true
+cover = "/hermes-setup-cover.jpg"
 +++
 
 [Hermes](https://hermesagent.com/) is an ephemeral personal agent. I have it running on a VPS so it can run around the clock.

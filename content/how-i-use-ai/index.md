@@ -5,6 +5,7 @@ type = "posts"
 author = "Srijan"
 authorTwitter = "lpeekl"
 readingTime = true
+cover = "/how-i-use-ai-cover.jpg"
 aliases = ["/agents/"]
 +++
 
