@@ -1,8 +1,11 @@
 +++
 title = "how i work with agents"
 date = 2026-12-15
+type = "posts"
+author = "Srijan"
+authorTwitter = "lpeekl"
+readingTime = true
 aliases = ["/agents/"]
-_build = { list = "never" }
 +++
 
 I split my work across 2 vm’s, one laptop and a smartphone.

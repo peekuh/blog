@@ -1,7 +1,10 @@
 +++
 title = "hermes setup"
 date = 2026-12-17
-_build = { list = "never" }
+type = "posts"
+author = "Srijan"
+authorTwitter = "lpeekl"
+readingTime = true
 +++
 
 [Hermes](https://hermesagent.com/) is an ephemeral personal agent. I have it running on a VPS so it can run around the clock.
